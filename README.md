@@ -334,15 +334,7 @@ streamlit run app.py
 
 ([Application Preview](screenshots/appln_preview.png))
 
----
-
-### 📄 Upload PDF
-
 ([Upload PDF](screenshots/upload_pdf.png))
-
----
-
-### 🤖 Ask Questions
 
 ([Question and Answer](screenshots/ques_ans.png))
 
