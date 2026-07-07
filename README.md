@@ -330,13 +330,13 @@ streamlit run app.py
 
 ---
 
-### 📸 Application Preview
+## 📸 Application Preview
 
-([Application Preview](screenshots/appln_preview.png))
+📸 [Application Preview](screenshots/appln_preview.png)
 
-([Upload PDF](screenshots/upload_pdf.png))
+📸 [Upload PDF](screenshots/upload_pdf.png)
 
-([Question and Answer](screenshots/ques_ans.png))
+📸 [Question and Answer](screenshots/ques_ans.png)
 
 ---
 
