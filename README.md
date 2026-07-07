@@ -2,7 +2,7 @@
 
 ---
 
-# 📌 Overview
+## 📌 Overview
 
 The **RAG Book Assistant** is an end-to-end **Generative AI application** that allows users to upload PDF documents and ask questions in natural language. The application leverages **Retrieval-Augmented Generation (RAG)** to retrieve relevant information from the uploaded document and generate accurate, context-aware answers using a Large Language Model (LLM).
 
@@ -12,7 +12,7 @@ The application is built using **Python, Streamlit, LangChain, OpenAI Embeddings
 
 ---
 
-# 🚀 Features
+## 🚀 Features
 
 📄 Upload any PDF document
 
@@ -34,15 +34,15 @@ The application is built using **Python, Streamlit, LangChain, OpenAI Embeddings
 
 ---
 
-# 🧠 End-to-End RAG Workflow
+## 🧠 End-to-End RAG Workflow
 
-## 📥 Document Upload
+### 📥 Document Upload
 
 Users upload a PDF through the Streamlit interface.
 
 ---
 
-## 📄 Document Loading
+### 📄 Document Loading
 
 The uploaded document is processed using:
 
@@ -52,7 +52,7 @@ Each page is converted into LangChain Document objects with page metadata.
 
 ---
 
-## ✂️ Text Chunking
+### ✂️ Text Chunking
 
 Large documents are split into smaller overlapping chunks using:
 
@@ -67,7 +67,7 @@ This preserves context while improving retrieval accuracy.
 
 ---
 
-## 🧠 Embedding Generation
+### 🧠 Embedding Generation
 
 Each text chunk is converted into dense vector embeddings using:
 
@@ -77,7 +77,7 @@ Embeddings capture semantic meaning, enabling intelligent similarity search rath
 
 ---
 
-## 🗂️ Vector Database
+### 🗂️ Vector Database
 
 The generated embeddings are stored inside:
 
@@ -93,7 +93,7 @@ allowing efficient semantic retrieval.
 
 ---
 
-## 🔍 Semantic Retrieval
+### 🔍 Semantic Retrieval
 
 When a user asks a question:
 
@@ -119,7 +119,7 @@ Retriever Configuration:
 
 ---
 
-## 🤖 Large Language Model
+### 🤖 Large Language Model
 
 The retrieved context and user question are passed to:
 
@@ -139,7 +139,7 @@ when the information is unavailable.
 
 ---
 
-## 📋 Answer Generation
+### 📋 Answer Generation
 
 The application returns:
 
@@ -150,47 +150,47 @@ allowing users to verify the origin of the information.
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-## Programming
+### Programming
 
 - Python
 
-## AI Framework
+### AI Framework
 
 - LangChain
 
-## Document Processing
+### Document Processing
 
 - PyPDFLoader
 
-## Text Processing
+### Text Processing
 
 - RecursiveCharacterTextSplitter
 
-## Embeddings
+### Embeddings
 
 - OpenAI Embeddings
 
-## Vector Database
+### Vector Database
 
 - ChromaDB
 
-## Large Language Model
+### Large Language Model
 
 - Mistral AI
 
-## Frontend
+### Frontend
 
 - Streamlit
 
-## Environment
+### Environment
 
 - Python Dotenv
 
 ---
 
-# ⚙️ Project Architecture
+## ⚙️ Project Architecture
 
 ```
                 Upload PDF
@@ -230,7 +230,7 @@ allowing users to verify the origin of the information.
 
 ---
 
-# 🔥 Key Features
+## 🔥 Key Features
 
 ✅ Retrieval-Augmented Generation (RAG)
 
@@ -254,7 +254,7 @@ allowing users to verify the origin of the information.
 
 ---
 
-# 📈 AI Concepts Covered
+## 📈 AI Concepts Covered
 
 - Retrieval-Augmented Generation (RAG)
 - LangChain
@@ -269,7 +269,7 @@ allowing users to verify the origin of the information.
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
 ```
 RAG-Book-Assistant/
@@ -292,28 +292,28 @@ RAG-Book-Assistant/
 
 ---
 
-# ⚙️ How to Run Locally
+## ⚙️ How to Run Locally
 
 ```bash
-# Clone Repository
+## Clone Repository
 
 git clone https://github.com/yourusername/RAG_Book_Assistant.git
 
-# Navigate to project folder
+## Navigate to project folder
 
 cd RAG_Book_Assistant
 
-# Create Virtual Environment
+## Create Virtual Environment
 
 python -m venv venv
 
-# Activate Virtual Environment
+## Activate Virtual Environment
 
-# Windows
+## Windows
 
 venv\Scripts\activate
 
-# Install Dependencies
+## Install Dependencies
 
 pip install -r requirements.txt
 
@@ -329,27 +329,23 @@ streamlit run app.py
 
 ---
 
-# 📸 Application Preview
+### 📸 Application Preview
 
-## 📄 Upload PDF
+([Application Preview](screenshots/appln_preview.png))
 
-*(Add Screenshot)*
+### 📄 Upload PDF
 
----
-
-## 🤖 Ask Questions
-
-*(Add Screenshot)*
+([Upload PDF](screenshots/upload_pdf.png))
 
 ---
 
-## 📚 Generated Answer
+### 🤖 Ask Questions
 
-*(Add Screenshot)*
+([Question and Answer](screenshots/ques_ans.png))
 
 ---
 
-# 💡 Business Applications
+## 💡 Business Applications
 
 This project can be used for:
 
@@ -364,7 +360,7 @@ This project can be used for:
 
 ---
 
-# 📚 Learning Outcomes
+## 📚 Learning Outcomes
 
 Through this project, I learned:
 
@@ -381,7 +377,7 @@ Through this project, I learned:
 
 ---
 
-# 🔮 Future Improvements
+## 🔮 Future Improvements
 
 💬 Multi-turn conversational memory
 
@@ -403,12 +399,12 @@ Through this project, I learned:
 
 ---
 
-# 👨‍💻 Author
+## 👨‍💻 Author
 
 **Kunal Shelukar**
 
 ---
 
-# 📜 License
+## 📜 License
 
 This project is licensed under the MIT License.
