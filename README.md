@@ -196,18 +196,19 @@ allowing users to verify the origin of the information.
                 Upload PDF
                      │
                      ▼
-             PyPDFLoader
+                PyPDFLoader
                      │
                      ▼
       RecursiveCharacterTextSplitter
                      │
                      ▼
-          OpenAI Embeddings
+            OpenAI Embeddings
                      │
                      ▼
            Chroma Vector Database
                      │
-             User Question
+                     ▼
+               User Question
                      │
                      ▼
           Semantic Retrieval (MMR)
@@ -216,10 +217,10 @@ allowing users to verify the origin of the information.
          Relevant Document Chunks
                      │
                      ▼
-      Prompt + Context + Question
+         Prompt + Context + Question
                      │
                      ▼
-              Mistral LLM
+                Mistral LLM
                      │
                      ▼
              Generated Answer
@@ -332,6 +333,8 @@ streamlit run app.py
 ### 📸 Application Preview
 
 ([Application Preview](screenshots/appln_preview.png))
+
+---
 
 ### 📄 Upload PDF
 
