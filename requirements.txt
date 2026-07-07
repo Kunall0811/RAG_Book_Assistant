@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-community
+langchain-openai
+langchain-mistralai
+chromadb
+python-dotenv
+pypdf
